@@ -1,88 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portafolio Web</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Lic. Eliecer Calderón | Abogado en Costa Rica</title>
+  <meta name="description" content="Lic. Eliecer Calderón, abogado. Asesorías en derecho penal, civil, comercial, administrativo, de familia, laboral y constitucional.">
+  <meta property="og:title" content="Lic. Eliecer Calderón | Abogado">
+  <meta property="og:description" content="Asesorías legales en penal, civil, comercial, administrativo, familia, laboral y constitucional.">
+  <meta property="og:image" content="assets/img/eliecer-calderon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-  <!-- Navigation -->
+  <!-- Navegación -->
   <nav class="navbar">
-    <div class="container">
-      <div class="navbar-content">
-        <div class="logo">Eliecer Cálderon</div>
-        <ul class="nav-links">
-          <li><a href="#home" class="nav-link active">Inicio</a></li>
-          <li><a href="#services" class="nav-link">Asesorías</a></li>
-          <li><a href="#about" class="nav-link">Contacto</a></li>
-        </ul>
-        <div class="hamburger">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </div>
-      </div>
+    <div class="container navbar-content">
+      <a href="#inicio" class="logo">Eliecer <span>Calderón</span></a>
+      <ul class="nav-links">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="#asesorias" class="nav-link">Asesorías</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Abrir menú">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="container">
-      <div class="hero-content">
-        <div class="profile-img">
-          <img src="assets/img/Imagen de WhatsApp 2025-06-25 a las 06.52.28_d574f91b.jpg" alt="Profile Image">
+  <!-- Inicio -->
+  <section id="inicio" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="eyebrow">Licenciado en Derecho</p>
+        <h1 class="title">Lic. Eliecer Calderón</h1>
+        <p class="subtitle">Asesoría legal con ética, rigor y cercanía, orientada a soluciones eficientes y justas.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/50688235433" target="_blank" rel="noopener" class="btn btn-primary">
+            <i class="fab fa-whatsapp"></i> Agendar consulta
+          </a>
+          <a href="tel:+50688235433" class="btn btn-outline">
+            <i class="fas fa-phone"></i> Llamar
+          </a>
         </div>
-        <h1 class="title">Licenciado <span class="gradient-text">En Derecho</span></h1>
-        <p class="subtitle">Con una firme vocación por la justicia, la ética y el servicio a
-          la comunidad. A lo largo de mi formación y experiencia, he desarrollado habilidades sólidas en el análisis
-          jurídico, la argumentación legal y la resolución de conflictos. Mi enfoque combina la rigurosidad académica
-          con una visión práctica, orientada a ofrecer soluciones eficientes y justas.</p>
+      </div>
+      <div class="profile-img">
+        <img src="assets/img/eliecer-calderon.jpg" alt="Lic. Eliecer Calderón">
       </div>
     </div>
   </section>
 
-  <!-- Services Section -->
-  <section id="services" class="services">
+  <!-- Sobre mí -->
+  <section id="sobre-mi" class="about">
+    <div class="container narrow">
+      <div class="section-header">
+        <h2 class="section-title">Sobre mí</h2>
+        <div class="section-divider"></div>
+      </div>
+      <p class="about-text">Con una firme vocación por la justicia, la ética y el servicio a la comunidad. A lo largo de mi
+        formación y experiencia, he desarrollado habilidades sólidas en el análisis jurídico, la argumentación legal y la
+        resolución de conflictos. Mi enfoque combina la rigurosidad académica con una visión práctica, orientada a
+        ofrecer soluciones eficientes y justas.</p>
+    </div>
+  </section>
+
+  <!-- Asesorías -->
+  <section id="asesorias" class="services">
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Asesorías</h2>
         <div class="section-divider"></div>
-        <p class="section-subtitle">Se ofrecen asesorías en las siguientes materias</p>
+        <p class="section-subtitle">Áreas del derecho en las que puedo ayudarle</p>
       </div>
       <div class="services-grid">
-        <div class="service-card">
+        <article class="service-card">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24">
-              <path fill="#fff"
+              <path fill="currentColor"
                 d="M2 21v-2h9V7.825q-.65-.225-1.125-.7T9.175 6H6l3 7q0 1.25-1.025 2.125T5.5 16t-2.475-.875T2 13l3-7H3V4h6.175q.3-.875 1.075-1.437T12 2t1.75.563T14.825 4H21v2h-2l3 7q0 1.25-1.025 2.125T18.5 16t-2.475-.875T15 13l3-7h-3.175q-.225.65-.7 1.125t-1.125.7V19h9v2zm14.625-8h3.75L18.5 8.65zm-13 0h3.75L5.5 8.65zM12 6q.425 0 .713-.288T13 5t-.288-.712T12 4t-.712.288T11 5t.288.713T12 6" />
             </svg>
           </div>
           <h3 class="service-title">Penal</h3>
-          <p class="service-description"></p>
-          <div class="contact-item">
-          </div>
-        </div>
-
-        <div class="service-card">
+          <p class="service-description">Defensa y acompañamiento en procesos penales, desde la denuncia hasta el juicio.</p>
+        </article>
+        <article class="service-card">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
-              <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+              <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
                 d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6l9 6m-1.5 12V10.333A48.4 48.4 0 0 0 12 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12z" />
             </svg>
           </div>
           <h3 class="service-title">Civil</h3>
-          <p class="service-description"></p>
-        </div>
-
-        <div class="service-card">
+          <p class="service-description">Contratos, cobros, responsabilidad civil y procesos ante los tribunales civiles.</p>
+        </article>
+        <article class="service-card">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 20 20">
-              <g fill="#fff">
+              <g fill="currentColor">
                 <path fill-rule="evenodd"
                   d="M3 11.5V15a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 17 15v-3.5h1V15a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 2 15v-3.5z"
                   clip-rule="evenodd" />
@@ -102,36 +123,33 @@
             </svg>
           </div>
           <h3 class="service-title">Comercial</h3>
-          <p class="service-description"></p>
-        </div>
-
-        <div class="service-card">
+          <p class="service-description">Asesoría a comercios y emprendimientos: sociedades, contratos y obligaciones.</p>
+        </article>
+        <article class="service-card">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
-              <path fill="none" stroke="#fff"
+              <path fill="none" stroke="currentColor"
                 d="M24 6.5c-.329 0-.659.07-.937.245C21.5 7.733 21.5 9.08 21.5 10v.5H17m-8 3h15m-7.5 0V24m-4.5-.5c-1 0-1.75-1.5-1.75-1.5c-.75-1.5-.75-2.5-.75-4v-1.5h-8v-.25l1.922-7.495A3 3 0 0 1 6.328 6.5H7.5l1.447 2.894a2 2 0 0 0 1.79 1.106H15m-7.65-6s-1.6-1-1.6-2.25a1.747 1.747 0 1 1 3.496 0C9.246 3.5 7.65 4.5 7.65 4.5z"
                 stroke-width="1" />
             </svg>
           </div>
           <h3 class="service-title">Administrativo</h3>
-          <p class="service-description"></p>
-        </div>
-
-        <div class="service-card">
+          <p class="service-description">Trámites, recursos y gestiones frente a la Administración Pública.</p>
+        </article>
+        <article class="service-card">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
-              <path fill="#fff"
+              <path fill="currentColor"
                 d="M18 6q-.825 0-1.412-.587T16 4t.588-1.412T18 2t1.413.588T20 4t-.587 1.413T18 6m-1 16v-8q0-1-.513-1.8t-1.312-1.25l.875-2.575q.2-.625.738-1T18 7t1.213.375t.737 1L22.5 16H20v6zm-4.5-10.5q-.625 0-1.062-.437T11 10t.438-1.062T12.5 8.5t1.063.438T14 10t-.437 1.063t-1.063.437M5.5 6q-.825 0-1.412-.587T3.5 4t.588-1.412T5.5 2t1.413.588T7.5 4t-.587 1.413T5.5 6m-2 16v-7H2V9q0-.825.588-1.412T4 7h3q.825 0 1.413.588T9 9v6H7.5v7zm7.5 0v-4h-1v-4q0-.625.438-1.062T11.5 12.5h2q.625 0 1.063.438T15 14v4h-1v4z" />
             </svg>
           </div>
           <h3 class="service-title">Familia</h3>
-          <p class="service-description"></p>
-        </div>
-
-        <div class="service-card">
+          <p class="service-description">Divorcios, pensiones alimentarias, custodia y otros asuntos de familia.</p>
+        </article>
+        <article class="service-card">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 48 48">
-              <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+              <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
                 <path
                   d="M18.45 44.798a37 37 0 0 1-3.676.202c-1.31 0-1.618-.095-2.677-.202c-1.37-.14-2.4-1.26-2.51-2.633L8.84 32.84c-.824-.038-2.564-.08-3.208-.12c-1.602-.101-2.798-1.485-2.614-3.08a54.3 54.3 0 0 1 2.363-10.684c.511-1.54 1.84-2.606 3.458-2.74C10.208 16.1 12.158 16 14.774 16s4.566.1 5.934.215c1.616.134 2.946 1.2 3.457 2.74A54 54 0 0 1 25.564 24M29 29c.208-1.041.625-2.186.99-3.072c.403-.98 1.247-1.705 2.3-1.83A15 15 0 0 1 34 24c.657 0 1.231.041 1.71.098c1.053.125 1.897.85 2.3 1.83c.365.886.782 2.03.99 3.072" />
                 <path
@@ -139,65 +157,57 @@
               </g>
             </svg>
           </div>
-          <h3 class="service-title">laboral</h3>
-          <p class="service-description"></p>
-        </div>
-
-        <div class="service-card">
+          <h3 class="service-title">Laboral</h3>
+          <p class="service-description">Despidos, liquidaciones y conflictos entre personas trabajadoras y patronos.</p>
+        </article>
+        <article class="service-card">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 12 12">
-              <path fill="#fff"
+              <path fill="currentColor"
                 d="M10.5 4h-2C7.67 4 7 3.33 7 2.5v-2c0-.28-.22-.5-.5-.5H2c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h8c.55 0 1-.45 1-1V4.5c0-.28-.22-.5-.5-.5m-2 6h-5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h5c.28 0 .5.22.5.5s-.22.5-.5.5m0-2h-5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h5c.28 0 .5.22.5.5s-.22.5-.5.5m0-2h-5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h5c.28 0 .5.22.5.5s-.22.5-.5.5M8 .5V2c0 .55.45 1 1 1h1.5c.45 0 .67-.54.35-.85l-2-2C8.54-.17 8 .06 8 .5" />
             </svg>
           </div>
           <h3 class="service-title">Constitucional</h3>
-          <p class="service-description"></p>
-        </div>
+          <p class="service-description">Recursos de amparo y hábeas corpus para proteger derechos fundamentales.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- About Section -->
-  <section id="about" class="about">
-    <div class="container">
+  <!-- Contacto -->
+  <section id="contacto" class="contact">
+    <div class="container narrow">
       <div class="section-header">
         <h2 class="section-title">Contacto</h2>
         <div class="section-divider"></div>
-        <p class="section-subtitle">Puedes contactarme con la siguiente información</p>
+        <p class="section-subtitle">Escríbame o llámeme para coordinar una consulta</p>
       </div>
-      <div class="about-content">
-        <div class="skills">
-          <div class="skill-grid">
-            <div class="skill-card">
-              <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
-                <path fill="#2563eb"
-                  d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m-.4 4.25l-7.07 4.42c-.32.2-.74.2-1.06 0L4.4 8.25a.85.85 0 1 1 .9-1.44L12 11l6.7-4.19a.85.85 0 1 1 .9 1.44" />
-              </svg>
-              <h4>Correo Electrónico</h4>
-              <p>Elicalperez@yahoo.es</p>
-              <p>eli.ema.mary@gmail.com</p>
-            </div>
-            <div class="skill-card">
-              <i class="fas fa-mobile-alt"></i>
-              <h4>Teléfono</h4>
-              <p>+506 8823 5433</p>
-            </div>
-          </div>
-        </div>
-        <div style="margin-bottom: 4rem;" class="social-icons">
-          <a href="https://mail.google.com/mail/?view=cm&to=eliecercalderon@gmail.com" target="_blank" class="social-icon"><i class="fas fa-envelope"></i></a>
-          <a href="href=tel:+50688235433" target="_blank" class="social-icon"><i class="fas fa-phone"></i></a>         
+      <div class="contact-grid">
+        <a href="https://wa.me/50688235433" target="_blank" rel="noopener" class="contact-card">
+          <i class="fab fa-whatsapp"></i>
+          <h4>WhatsApp</h4>
+          <p>+506 8823 5433</p>
+        </a>
+        <a href="tel:+50688235433" class="contact-card">
+          <i class="fas fa-phone"></i>
+          <h4>Teléfono</h4>
+          <p>+506 8823 5433</p>
+        </a>
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <h4>Correo electrónico</h4>
+          <p><a href="mailto:Elicalperez@yahoo.es">Elicalperez@yahoo.es</a></p>
+          <p><a href="mailto:eli.ema.mary@gmail.com">eli.ema.mary@gmail.com</a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- Pie de página -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-content">        
-        <p class="copyright">© 2025 Eliecer Cálderon. All rights reserved. Built by Emmanuel Campos</p>
-      </div>
+      <p>© <span id="year">2025</span> Eliecer Calderón. Todos los derechos reservados.</p>
+      <p class="credit">Sitio creado por Emmanuel Campos</p>
     </div>
   </footer>
 
