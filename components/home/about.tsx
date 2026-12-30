@@ -1,5 +1,4 @@
 import Link from "next/link"
-import { Pending } from "@/components/markers"
 import { areas } from "@/lib/content"
 
 export function About() {
@@ -7,7 +6,7 @@ export function About() {
     <section
       id="sobre"
       aria-labelledby="sobre-title"
-      className="scroll-mt-24 pb-16 sm:pb-20 lg:pb-24"
+      className="scroll-mt-24 py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7">
@@ -44,30 +43,31 @@ export function About() {
               Ficha profesional
             </p>
 
-            <dl className="mt-6 grid gap-5">
-              <div>
-                <dt className="text-sm text-primary-foreground/75">Nombre</dt>
-                <dd className="mt-1 text-lg font-medium">Lic. Eliecer Calderón</dd>
-              </div>
-              <div>
-                <dt className="text-sm text-primary-foreground/75">Profesión</dt>
-                <dd className="mt-1 text-lg font-medium">Licenciado en Derecho</dd>
-              </div>
-              <div>
-                <dt className="text-sm text-primary-foreground/75">Número de carné</dt>
-                <dd className="mt-1.5">
-                  <Pending tone="dark" detail="número de carné y colegio profesional." />
-                </dd>
-              </div>
-              <div>
-                <dt className="text-sm text-primary-foreground/75">
-                  Formación académica
-                </dt>
-                <dd className="mt-1.5">
-                  <Pending tone="dark" detail="títulos y estudios." />
-                </dd>
-              </div>
-            </dl>
+            <div className="mt-6 flex items-center gap-5 sm:gap-6">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/lic-eliecer-calderon-pasaporte.jpg"
+                alt="Retrato del Lic. Eliecer Calderón."
+                width={280}
+                height={360}
+                loading="lazy"
+                className="aspect-[7/9] w-28 shrink-0 rounded-xl border-2 border-primary-foreground/85 object-cover sm:w-32"
+              />
+              <dl className="grid min-w-0 gap-5">
+                <div>
+                  <dt className="text-sm text-primary-foreground/75">Nombre</dt>
+                  <dd className="mt-1 text-lg font-medium leading-snug">
+                    Lic. Eliecer Calderón
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-sm text-primary-foreground/75">Profesión</dt>
+                  <dd className="mt-1 text-lg font-medium leading-snug">
+                    Licenciado en Derecho
+                  </dd>
+                </div>
+              </dl>
+            </div>
 
             <div className="mt-8 border-t border-primary-foreground/15 pt-6">
               <p className="text-[13px] font-semibold uppercase tracking-[0.18em] text-accent-light">

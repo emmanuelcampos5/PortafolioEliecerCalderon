@@ -1,5 +1,4 @@
 import { CtaLink } from "@/components/cta-link"
-import { Pending, ReviewBadge } from "@/components/markers"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import { processSteps } from "@/lib/content"
 import { whatsappHref } from "@/lib/site"
@@ -40,11 +39,6 @@ export function Process() {
               <p className="mt-2 text-[15px] leading-relaxed text-foreground/80">
                 {step.text}
               </p>
-              {step.pending ? (
-                <p className="mt-3">
-                  <Pending detail={step.pending} />
-                </p>
-              ) : null}
             </li>
           ))}
         </ol>
@@ -64,11 +58,6 @@ export function Process() {
             Escribir por WhatsApp
           </CtaLink>
         </div>
-
-        <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
-          <ReviewBadge />
-          <span>Estos pasos describen la forma de trabajo y deben validarse.</span>
-        </p>
       </div>
     </section>
   )

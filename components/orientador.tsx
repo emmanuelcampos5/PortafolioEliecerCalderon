@@ -4,7 +4,6 @@ import { useState } from "react"
 import Link from "next/link"
 import { ArrowRight, Check } from "lucide-react"
 import { CtaLink } from "@/components/cta-link"
-import { ReviewBadge } from "@/components/markers"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import { areas, situations } from "@/lib/content"
 import { whatsappHref } from "@/lib/site"
@@ -160,7 +159,6 @@ export function Orientador() {
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-border pt-5 text-sm text-muted-foreground">
                   <span>Orientación general, no es asesoría para su caso.</span>
-                  <ReviewBadge />
                   {area ? (
                     <Link
                       href={`/areas/${area.slug}`}

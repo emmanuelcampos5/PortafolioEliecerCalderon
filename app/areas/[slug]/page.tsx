@@ -3,7 +3,6 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Phone } from "lucide-react"
 import { CtaLink } from "@/components/cta-link"
-import { ReviewBadge } from "@/components/markers"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import { areas, getArea } from "@/lib/content"
 import { pageMetadata } from "@/lib/seo"
@@ -139,10 +138,6 @@ export default async function AreaPage({ params }: AreaPageProps) {
             </section>
 
             <div className="mt-8 grid gap-3">
-              <p className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-                <ReviewBadge />
-                <span>Contenido legal general: debe ser validado antes de publicar.</span>
-              </p>
               <p className="text-sm leading-relaxed text-muted-foreground">
                 La información de esta página es general, propia del ordenamiento
                 costarricense, y no sustituye una consulta sobre su caso particular.

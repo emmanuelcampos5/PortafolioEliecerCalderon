@@ -1,5 +1,4 @@
 import Link from "next/link"
-import { ReviewBadge } from "@/components/markers"
 import { site, whatsappHref } from "@/lib/site"
 
 const footerSections = [
@@ -7,7 +6,6 @@ const footerSections = [
   { href: "/#orientador", label: "Orientador" },
   { href: "/#areas", label: "Áreas de práctica" },
   { href: "/#proceso", label: "Cómo es el proceso" },
-  { href: "/guias", label: "Guías" },
   { href: "/#preguntas", label: "Preguntas frecuentes" },
   { href: "/#contacto", label: "Contacto" },
 ]
@@ -83,8 +81,7 @@ export function SiteFooter() {
         <div className="mt-14 border-t border-primary-foreground/15 pt-6 text-sm leading-relaxed text-ink-muted">
           <p>
             La información de este sitio es de carácter general y no sustituye una
-            consulta legal.{" "}
-            <ReviewBadge tone="dark" className="ml-0.5 align-middle" />
+            consulta legal.
           </p>
           <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p>© {year} Eliecer Calderón. Todos los derechos reservados.</p>

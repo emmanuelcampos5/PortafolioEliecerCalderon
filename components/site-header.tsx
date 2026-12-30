@@ -11,7 +11,6 @@ const navItems = [
   { href: "/#orientador", label: "Orientador" },
   { href: "/#areas", label: "Áreas" },
   { href: "/#proceso", label: "Proceso" },
-  { href: "/#guias", label: "Guías" },
   { href: "/#preguntas", label: "Preguntas" },
 ]
 

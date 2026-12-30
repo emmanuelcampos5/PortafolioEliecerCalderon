@@ -3,9 +3,7 @@ import { About } from "@/components/home/about"
 import { AreasIndex } from "@/components/home/areas-index"
 import { Contact } from "@/components/home/contact"
 import { Faq } from "@/components/home/faq"
-import { GuidesPreview } from "@/components/home/guides-preview"
 import { Hero } from "@/components/home/hero"
-import { Prepare } from "@/components/home/prepare"
 import { Process } from "@/components/home/process"
 import { Orientador } from "@/components/orientador"
 import { faqs } from "@/lib/content"
@@ -35,15 +33,11 @@ export const metadata: Metadata = {
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqs
-    .filter((item): item is { question: string; answer: string } =>
-      Boolean(item.answer),
-    )
-    .map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: { "@type": "Answer", text: item.answer },
-    })),
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
 }
 
 export default function HomePage() {
@@ -54,9 +48,7 @@ export default function HomePage() {
         <Orientador />
         <AreasIndex />
         <Process />
-        <Prepare />
         <About />
-        <GuidesPreview />
         <Faq />
         <Contact />
       </main>

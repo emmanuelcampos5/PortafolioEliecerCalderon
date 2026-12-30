@@ -1,7 +1,6 @@
 import { Clock, Mail, Phone } from "lucide-react"
 import { ContactForm } from "@/components/contact-form"
 import { CtaLink } from "@/components/cta-link"
-import { Pending } from "@/components/markers"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import { site, whatsappHref } from "@/lib/site"
 
@@ -66,9 +65,10 @@ export function Contact() {
                 <Clock className="mt-1 size-5 shrink-0 text-accent-light" aria-hidden="true" />
                 <div>
                   <p className="text-primary-foreground/75">Horario de atención</p>
-                  <div className="mt-1.5">
-                    <Pending tone="dark" detail="días y horas de atención." />
-                  </div>
+                  <p className="mt-1.5 leading-relaxed">
+                    No tengo un horario fijo: respondo su consulta apenas tengo un
+                    espacio. Podemos coordinar una reunión presencial o virtual.
+                  </p>
                 </div>
               </div>
             </div>

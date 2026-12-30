@@ -1,5 +1,4 @@
 import { Plus } from "lucide-react"
-import { Pending, ReviewBadge } from "@/components/markers"
 import { faqs } from "@/lib/content"
 
 export function FaqList() {
@@ -19,12 +18,7 @@ export function FaqList() {
             </span>
           </summary>
           <div className="max-w-2xl pb-6 pr-10 text-[15px] leading-relaxed text-muted-foreground sm:text-base">
-            {item.pending ? (
-              <Pending detail={item.pending} />
-            ) : (
-              <p>{item.answer}</p>
-            )}
-            {item.review ? <ReviewBadge className="mt-3" /> : null}
+            <p>{item.answer}</p>
           </div>
         </details>
       ))}

@@ -119,19 +119,19 @@ export const areas: Area[] = [
   {
     slug: "familia",
     name: "Familia",
-    summary: "Divorcios, pensiones, cuidados personales y otros asuntos de familia.",
+    summary: "Divorcios, pensiones, guarda y crianza, y otros asuntos de familia.",
     headline: "Asuntos de familia, con trato cuidadoso",
     intro:
       "Las decisiones de familia afectan a personas que suelen estar pasando por un momento difícil. Tener información clara sobre las opciones, los documentos y los posibles acuerdos ayuda a tomar decisiones con más calma y a cuidar lo importante.",
     situations: [
       "Necesito divorciarme o separarme.",
       "Hay un conflicto por la pensión alimentaria.",
-      "Necesito regular el cuidado personal o las visitas de mis hijos.",
+      "Necesito regular la guarda y crianza o las visitas de mis hijos.",
       "Tengo dudas sobre los bienes de la familia.",
       "Necesito gestionar el reconocimiento o la investigación de paternidad.",
     ],
     documents: [
-      "Certificados de matrimonio y de nacimiento, según el caso.",
+      "Certificaciones de matrimonio y de nacimiento, según el caso.",
       "Comprobantes de ingresos y gastos de ambas partes, si los tiene.",
       "Acuerdos previos, notificaciones o resoluciones del Juzgado de Familia.",
       "Datos de la otra parte y de los hijos.",
@@ -241,7 +241,7 @@ export const situations: Situation[] = [
     title: "Divorcio o separación",
     lead: "Un divorcio implica decidir sobre bienes, hijos y su cuidado cuando los hay. Antes de iniciar, conviene tener claro el estado del matrimonio y qué acuerdos existen entre las partes.",
     bullets: [
-      "Certificado de matrimonio y datos de ambos cónyuges.",
+      "Certificación de matrimonio y datos de ambos cónyuges.",
       "Datos de los hijos y su situación actual, si los hay.",
       "Acuerdos o desacuerdos sobre bienes, pensión y cuidados.",
     ],
@@ -253,7 +253,7 @@ export const situations: Situation[] = [
     label: "Me denunciaron",
     areaSlug: "penal",
     title: "Denuncia o causa penal",
-    lead: "Si recibió una denuncia, una citación o una acusación, lo primero es identificar la autoridad que actúa, el número de expediente y la etapa del proceso. No asista ni declare sin saber de qué se le acusa.",
+    lead: "Si recibió una denuncia, una citación o una acusación, lo primero es identificar la autoridad que actúa, el número de expediente y la etapa del proceso. Asista a la citación, pero procure contar con asesoría antes de declarar.",
     bullets: [
       "La denuncia, citación o notificación que recibió, con su fecha.",
       "El número de causa o expediente y el despacho que lo tramita.",
@@ -341,7 +341,6 @@ export const situations: Situation[] = [
 export type ProcessStep = {
   title: string
   text: string
-  pending?: string
 }
 
 export const processSteps: ProcessStep[] = [
@@ -356,7 +355,6 @@ export const processSteps: ProcessStep[] = [
   {
     title: "Ruta y honorarios",
     text: "Se le explican las opciones, los pasos previsibles y los honorarios. Solo si usted decide continuar se formaliza la contratación.",
-    pending: "honorarios y forma de trabajo",
   },
   {
     title: "Trabajo y seguimiento",
@@ -364,312 +362,60 @@ export const processSteps: ProcessStep[] = [
   },
 ]
 
-export type ChecklistItem = {
-  title: string
-  text: string
-}
-
-export const consultationChecklist: ChecklistItem[] = [
-  {
-    title: "Una cronología breve",
-    text: "Anote qué pasó y en qué fechas, en orden. Una hoja o una nota en el teléfono es suficiente.",
-  },
-  {
-    title: "Los documentos base",
-    text: "Cédula, contratos, notificaciones, recibos, mensajes y comprobantes relacionados con el asunto.",
-  },
-  {
-    title: "Lo que ya hizo",
-    text: "Trámites presentados, respuestas recibidas y nombres de las personas o instituciones involucradas.",
-  },
-  {
-    title: "Sus preguntas",
-    text: "Qué le preocupa, qué le gustaría resolver y qué opciones ha considerado.",
-  },
-]
-
 export type FaqItem = {
   question: string
-  answer?: string
-  pending?: string
-  review?: boolean
+  answer: string
 }
 
 export const faqs: FaqItem[] = [
   {
     question: "¿Cómo puedo contactar al Lic. Calderón?",
     answer:
-      "La vía más directa es WhatsApp: +506 8823 5433. También puede llamar a ese mismo número o escribir a Elicalperez@yahoo.es o a eli.ema.mary@gmail.com. Si lo prefiere, el formulario de contacto de esta página le ayuda a armar el mensaje.",
+      "La vía más directa es WhatsApp: +506 8823 5433. También puede llamarme a ese mismo número o escribirme a Elicalperez@yahoo.es o a eli.ema.mary@gmail.com. Si lo prefiere, el formulario de contacto de esta página le ayuda a armar el mensaje.",
   },
   {
     question: "¿Tengo que saber en qué área está mi caso?",
     answer:
-      "No. La mayoría de las personas no conoce las categorías del derecho y no necesita conocerlas. Describa lo que pasó con sus palabras; a partir de eso se identifica el área y los posibles pasos.",
+      "No. La mayoría de las personas no conoce las categorías del derecho y no necesita conocerlas. Cuénteme lo que pasó con sus palabras; a partir de eso identifico el área y los posibles pasos.",
   },
   {
     question: "¿Qué información conviene enviar en el primer mensaje?",
     answer:
-      "Una descripción breve de lo ocurrido, las fechas importantes, qué documentos tiene y qué le gustaría resolver. No es necesario enviar documentos completos ni datos sensibles en el primer contacto.",
+      "Envíeme una descripción breve de lo ocurrido, las fechas importantes, qué documentos tiene y qué le gustaría resolver. No es necesario que me envíe documentos completos ni datos sensibles en el primer contacto.",
   },
   {
     question: "¿Escribir por WhatsApp me obliga a contratar sus servicios?",
     answer:
-      "No. El primer contacto sirve para conocer su situación y orientarle sobre los siguientes pasos. La forma de trabajo, los alcances y los honorarios se acuerdan antes de iniciar cualquier gestión.",
-    review: true,
+      "No. El primer contacto me sirve para conocer su situación y orientarle sobre los siguientes pasos. La forma de trabajo, los alcances y los honorarios los acordamos antes de iniciar cualquier gestión.",
   },
   {
     question: "¿La primera consulta tiene un costo?",
-    pending: "costo de la primera consulta, si aplica, y forma de pago.",
+    answer:
+      "Escríbame por WhatsApp y pactamos una reunión para conversar sobre los hechos. Esa conversación no significa que yo haya asumido su caso ni que usted me haya contratado. Si después quiere contar con mis servicios, le digo cuánto cuestan y, solo si está de acuerdo, hablamos de facturación.",
   },
   {
     question: "¿Dónde atiende y en qué horario?",
-    pending: "lugar o modalidad de atención y horario de disponibilidad.",
+    answer:
+      "Podemos coordinar una reunión presencial o virtual, según lo que le resulte más cómodo. No tengo un horario fijo: respondo su consulta apenas tengo un espacio disponible.",
   },
   {
     question: "¿Puede garantizarme el resultado de mi caso?",
     answer:
-      "No. Ningún abogado puede prometer un resultado: cada asunto depende de los hechos, las pruebas y la valoración de quien decide. El compromiso es trabajar con rigor y transparencia en cada etapa.",
-    review: true,
+      "No. Ningún abogado puede prometer un resultado: cada asunto depende de los hechos, las pruebas y la valoración de quien decide. Mi compromiso es trabajar con rigor y transparencia en cada etapa.",
   },
   {
     question: "¿Cuánto puede durar un proceso?",
     answer:
-      "Depende de la materia, de la complejidad del caso y de la carga de los tribunales. Por eso no es responsable prometer un plazo. Una vez que se conozca su situación, se le puede explicar el camino previsible y las etapas que podrían aplicar.",
-    review: true,
+      "Depende de la materia, de la complejidad del caso y de la carga de los tribunales. Por eso no sería responsable prometerle un plazo. Una vez que conozca su situación, puedo explicarle el camino previsible y las etapas que podrían aplicar.",
   },
   {
     question: "¿Lo que le escriba es confidencial?",
     answer:
-      "El secreto profesional es un deber de todo abogado en el ejercicio de su profesión, por lo que la información que reciba el Lic. Calderón con motivo de su consulta merece reserva. Aun así, procure no enviar más datos sensibles de los necesarios.",
-    review: true,
+      "El secreto profesional es un deber de todo abogado en el ejercicio de su profesión, por lo que la información que yo reciba con motivo de su consulta merece reserva. Aun así, procure no enviarme más datos sensibles de los necesarios.",
   },
   {
     question: "¿Qué hago si estoy en peligro ahora mismo?",
     answer:
-      "Llame al 911 de inmediato. Si se trata de una urgencia legal pero no de un peligro inmediato, puede llamar al +506 8823 5433 o escribir por WhatsApp.",
+      "Llame al 911 de inmediato. Si se trata de una urgencia legal pero no de un peligro inmediato, puede llamarme al +506 8823 5433 o escribirme por WhatsApp.",
   },
 ]
-
-export type GuideBlock =
-  | { type: "p"; text: string }
-  | { type: "h2"; text: string }
-  | { type: "ul"; items: string[] }
-  | { type: "aside"; text: string }
-
-export type Guide = {
-  slug: string
-  title: string
-  excerpt: string
-  areaLabel: string
-  waMessage: string
-  blocks: GuideBlock[]
-}
-
-export const guides: Guide[] = [
-  {
-    slug: "si-lo-despidieron",
-    title: "Si lo despidieron: cómo ordenar su caso antes de actuar",
-    excerpt:
-      "Una guía práctica para reunir la información básica, entender qué suele revisarse y evitar decisiones apresuradas.",
-    areaLabel: "Laboral",
-    waMessage:
-      "Hola, Lic. Calderón. Leí la guía sobre despidos y necesito orientación sobre mi situación.",
-    blocks: [
-      {
-        type: "p",
-        text: "Un despido suele llegar con desconcierto y con presión por actuar rápido. Antes de dar por cerrado un acuerdo o de discutir con la empleadora, conviene ordenar los hechos y los documentos. Esta guía le ayuda a hacerlo con calma.",
-      },
-      { type: "h2", text: "1. Fije los hechos básicos" },
-      {
-        type: "p",
-        text: "Anote en una hoja la fecha en que empezó a trabajar, el puesto, cuánto ganaba y cómo le comunicaron la terminación: en persona, por teléfono, por escrito o por mensaje. Si recibió una carta, consérvela tal como se la entregaron.",
-      },
-      { type: "h2", text: "2. Reúna lo que ya existe" },
-      {
-        type: "ul",
-        items: [
-          "Contrato de trabajo y cualquier anexo.",
-          "Colillas de pago, comprobantes de depósito y el último reporte de deducciones.",
-          "Carta de despido o renuncia, si existe.",
-          "Mensajes, correos y notas de voz sobre los motivos del despido o sobre temas laborales.",
-          "Registros de horario, marcas de entrada y salida o cualquier prueba de horas extra.",
-        ],
-      },
-      { type: "h2", text: "3. No firme sobre la marcha" },
-      {
-        type: "p",
-        text: "Es común que, en la misma reunión, se le pida firmar una renuncia, un recibo o un acuerdo de terminación. Aunque insistan, tenga presente que lo que firme puede tener efectos sobre sus derechos. Pida una copia, tómese el tiempo de leerla y, si no la entiende, no la firme sin orientación.",
-      },
-      { type: "h2", text: "4. Qué suele revisarse" },
-      {
-        type: "p",
-        text: "En materia laboral se examina el tipo de terminación y las circunstancias: si hubo causa, si se dio aviso, si quedaron pagos pendientes y cuáles pruebas existen. Cada caso es diferente y ningún resultado puede prometerse de antemano.",
-      },
-      { type: "h2", text: "5. Cuándo consultar" },
-      {
-        type: "p",
-        text: "Cuanto antes. Los derechos laborales y las vías para reclamarlos pueden estar sujetos a plazos. Escriba al Lic. Calderón por WhatsApp con una idea general de lo que pasó y la fecha del despido.",
-      },
-      {
-        type: "aside",
-        text: "Información general para Costa Rica, con fines educativos. No es asesoría legal para su caso particular.",
-      },
-    ],
-  },
-  {
-    slug: "le-llego-una-citacion",
-    title: "Le llegó una citación o una notificación: qué hacer primero",
-    excerpt:
-      "Qué suele significar una citación, cómo guardar la información importante y por qué conviene buscar orientación antes de firmar o declarar.",
-    areaLabel: "Guía general",
-    waMessage:
-      "Hola, Lic. Calderón. Recibí una citación o notificación y necesito orientación sobre qué hacer.",
-    blocks: [
-      {
-        type: "p",
-        text: "Una citación, una notificación judicial o una comunicación de una institución pública casi siempre requiere atención y, en muchos casos, una reacción dentro de un plazo. La primera medida es la calma: no ignorarla, pero tampoco actuar sin entender.",
-      },
-      { type: "h2", text: "1. Identifique quién la envía y para qué" },
-      {
-        type: "p",
-        text: "Anote la autoridad o el juzgado que la emite, el nombre del proceso, el número de expediente y la fecha de la cita o del plazo. Ese número de expediente suele ser la puerta de entrada a la información del caso.",
-      },
-      { type: "h2", text: "2. Conserve todo con fechas" },
-      {
-        type: "ul",
-        items: [
-          "El documento completo; si lo recibió en papel, guárdelo con el sobre.",
-          "Si llegó por correo o por un sistema electrónico, guarde el correo o la captura con la fecha.",
-          "Anote cuándo y cómo lo recibió.",
-        ],
-      },
-      { type: "h2", text: "3. Distinga de qué área viene" },
-      {
-        type: "p",
-        text: "La autoridad que envía la comunicación y el motivo cambian mucho el camino: puede tratarse de un procedimiento civil o de familia, de una causa penal o de un acto administrativo. Esa diferencia importa, porque los derechos y los plazos no son iguales.",
-      },
-      { type: "h2", text: "4. Antes de firmar o declarar" },
-      {
-        type: "p",
-        text: "No firme documentos que no entienda, no se presente a declarar sin saber de qué se le acusa y no entregue información sensible sin orientación. Si ya acudió, anote lo que le preguntaron y lo que respondió.",
-      },
-      { type: "h2", text: "5. Busque orientación pronto" },
-      {
-        type: "p",
-        text: "Si la citación es reciente o la cita está cerca, no espere. Escriba por WhatsApp indicando la autoridad, la fecha y el motivo general, y describa el documento que recibió.",
-      },
-      {
-        type: "aside",
-        text: "Si tiene miedo por su seguridad o cree que existe un riesgo inmediato, llame al 911. Esta guía es información general y no sustituye una consulta.",
-      },
-    ],
-  },
-  {
-    slug: "me-deben-dinero",
-    title: "Me deben dinero: por dónde empezar",
-    excerpt:
-      "Cómo documentar una deuda, ordenar las pruebas y entender por qué el tipo de respaldo cambia la vía para cobrar.",
-    areaLabel: "Civil y Comercial",
-    waMessage:
-      "Hola, Lic. Calderón. Leí la guía sobre deudas y necesito orientación para reclamar un dinero que me deben.",
-    blocks: [
-      {
-        type: "p",
-        text: "Reclamar un dinero prestado o un pago pendiente empieza mucho antes de cualquier tribunal: empieza por saber qué prueba existe de la deuda. A partir de eso se puede saber si conviene un acuerdo, un cobro formal u otra vía.",
-      },
-      { type: "h2", text: "1. Identifique la obligación" },
-      {
-        type: "p",
-        text: "Aclare si la deuda viene de un préstamo entre conocidos, una venta, un servicio prestado, un contrato comercial o un pagaré. Anote el monto, la fecha en que nació y cuándo debía pagarse.",
-      },
-      { type: "h2", text: "2. Reúna las pruebas" },
-      {
-        type: "ul",
-        items: [
-          "Contrato, pagaré, letra de cambio o documento firmado.",
-          "Facturas y comprobantes de entrega del producto o del servicio.",
-          "Transferencias, depósitos o pagos parciales.",
-          "Mensajes, correos o audios donde la otra persona reconozca la deuda o pida tiempo.",
-        ],
-      },
-      { type: "h2", text: "3. Intente un acuerdo por escrito" },
-      {
-        type: "p",
-        text: "Muchas deudas se resuelven con un acuerdo de pago razonable. Si llega a uno, redáctelo de forma clara: quién paga, cuánto, cuándo y qué pasa si se incumple. Un acuerdo mal redactado puede convertirse en un problema nuevo.",
-      },
-      { type: "h2", text: "4. Qué cambia según el documento" },
-      {
-        type: "p",
-        text: "No es lo mismo cobrar una deuda respaldada con un documento ejecutivo que una deuda que solo consta en mensajes. Esa diferencia influye en el tipo de proceso, en su duración y en las pruebas necesarias.",
-      },
-      { type: "h2", text: "5. Cuándo consultar" },
-      {
-        type: "p",
-        text: "Si la otra parte dejó de responder, si el plazo venció hace tiempo o si el monto es considerable, conviene revisar el caso antes de seguir reclamando por cuenta propia. Algunas acciones pueden prescribir con el tiempo.",
-      },
-      {
-        type: "aside",
-        text: "Información general para Costa Rica, con fines educativos. No es asesoría legal para su caso particular.",
-      },
-    ],
-  },
-  {
-    slug: "preparar-su-primera-consulta",
-    title: "Cómo preparar su primera consulta",
-    excerpt:
-      "Una lista sencilla para aprovechar la conversación: qué anotar, qué documentos llevar y qué preguntas hacer.",
-    areaLabel: "Guía general",
-    waMessage:
-      "Hola, Lic. Calderón. Leí la guía para preparar la primera consulta y me gustaría agendar una conversación.",
-    blocks: [
-      {
-        type: "p",
-        text: "La primera conversación con un abogado funciona mejor cuando hay un punto de partida ordenado. No necesita saber de leyes ni tener todo resuelto: basta con reunir los hechos y los documentos que ya están a su alcance.",
-      },
-      { type: "h2", text: "Antes de la conversación" },
-      {
-        type: "ul",
-        items: [
-          "Escriba una cronología breve: qué pasó y en qué fechas.",
-          "Reúna los documentos básicos: cédula, contratos, notificaciones, recibos y mensajes.",
-          "Anote los nombres de las personas o instituciones involucradas.",
-          "Piense en qué le gustaría resolver y en las preguntas que quiere hacer.",
-        ],
-      },
-      { type: "h2", text: "Durante la conversación" },
-      {
-        type: "ul",
-        items: [
-          "Cuente los hechos con sus palabras; el abogado le preguntará lo que falte.",
-          "Pregunte por los pasos posibles, los riesgos y los tiempos estimados.",
-          "Pida que le expliquen los honorarios y la forma de trabajo antes de decidir.",
-          "Si algo no le queda claro, pídale que se lo explique de nuevo.",
-        ],
-      },
-      { type: "h2", text: "Si no tiene todos los documentos" },
-      {
-        type: "p",
-        text: "No se preocupe. Es normal no contar con todo. Parte del trabajo consiste en saber qué falta, cómo conseguirlo y qué conviene conservar. Si tiene una fecha límite cercana, dígalo desde el primer mensaje.",
-      },
-      {
-        type: "aside",
-        text: "Esta guía es información general y no sustituye una consulta sobre su caso.",
-      },
-    ],
-  },
-]
-
-export function getGuide(slug: string): Guide | undefined {
-  return guides.find((guide) => guide.slug === slug)
-}
-
-export function readingMinutes(guide: Guide) {
-  const words = guide.blocks
-    .map((block) => {
-      if (block.type === "ul") return block.items.join(" ")
-      return block.text
-    })
-    .join(" ")
-    .split(/\s+/).length
-  return Math.max(2, Math.ceil(words / 180))
-}
