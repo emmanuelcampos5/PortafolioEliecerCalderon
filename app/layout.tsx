@@ -5,6 +5,7 @@ import "./globals.css"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { WhatsAppFloat } from "@/components/whatsapp-float"
+import { shareImage } from "@/lib/seo"
 import { siteUrl } from "@/lib/site"
 
 const geist = Geist({
@@ -49,11 +50,13 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_CR",
     siteName: "Lic. Eliecer Calderón",
+    images: [shareImage],
     title: "Lic. Eliecer Calderón | Abogado en Costa Rica",
     description: siteDescription,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: [shareImage],
     title: "Lic. Eliecer Calderón | Abogado en Costa Rica",
     description: siteDescription,
   },

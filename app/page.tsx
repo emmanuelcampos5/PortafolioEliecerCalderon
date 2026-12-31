@@ -7,6 +7,7 @@ import { Hero } from "@/components/home/hero"
 import { Process } from "@/components/home/process"
 import { Orientador } from "@/components/orientador"
 import { faqs } from "@/lib/content"
+import { shareImage } from "@/lib/seo"
 
 const homeDescription =
   "Asesoría legal con ética, rigor y cercanía en Costa Rica: áreas penal, civil, comercial, administrativa, de familia, laboral y constitucional. Escríbale por WhatsApp al +506 8823 5433."
@@ -19,12 +20,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_CR",
     siteName: "Lic. Eliecer Calderón",
+    images: [shareImage],
     title: "Lic. Eliecer Calderón | Abogado en Costa Rica",
     description: homeDescription,
     url: "/",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: [shareImage],
     title: "Lic. Eliecer Calderón | Abogado en Costa Rica",
     description: homeDescription,
   },
