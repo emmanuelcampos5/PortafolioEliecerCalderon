@@ -1,0 +1,8 @@
+Lic. Eliecer Calderón: anuncio vertical
+
+Imagen: una sola línea dibujada por código. El retrato se trazó a mano sobre la fotografía que usa su sitio web.
+Motor de línea y papel: geom.js y paper.js adaptados de la biblioteca Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar; ver su LICENSE).
+Tipografías (SIL Open Font License 1.1, textos en fonts/): Caveat, de Impallari Type; Sacramento, de Astigmatic.
+Voz: sintética, Microsoft es-CR-JuanNeural mediante edge-tts (servicio en línea; revise los términos de Microsoft para uso comercial).
+Música: original, compuesta para este video y sintetizada en mix.py (guitarra y kalimba por modelado físico). Sin muestras de terceros.
+Efectos: sintetizados en mix.py.

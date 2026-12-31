@@ -25,3 +25,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# videos promocionales: archivos intermedios que build.sh regenera
+/promo-eliecer*/out/
+/promo-eliecer*/stills/
+/promo-eliecer*/voice/
+/promo-eliecer*/events.json
+/promo-eliecer/ref.png
